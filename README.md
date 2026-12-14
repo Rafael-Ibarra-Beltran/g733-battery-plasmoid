@@ -26,7 +26,7 @@ Widget para el panel de KDE Plasma 6 que muestra en todo momento el porcentaje d
 
 ## Descripción
 
-> **Proyecto personal.** Hice este widget para mi propio equipo: CachyOS con KDE Plasma 6 (Wayland) y mi headset **Logitech G733**. Solo lo he probado en ese entorno y con ese periférico. Para mi mouse, el Ajazz AJ159, hice otro widget aparte: [aj159-battery-plasmoid](https://github.com/Rafael-Ibarra-Beltran/aj159-battery-plasmoid).
+> **Proyecto personal.** Hice este widget para mi propio equipo: CachyOS con KDE Plasma 6 (Wayland) y mi headset **Logitech G733**. Solo lo he probado en ese entorno y con ese periférico. Para mi mouse, el Ajazz AJ159, hice otro widget aparte: [aj159-battery-plasmoid](https://github.com/Rafael-Ibarra-Beltran/aj159-battery-plasmoid). Como también uso Hyprland, hice una versión para ese escritorio como módulo de Waybar: [g733-battery-waybar](https://github.com/Rafael-Ibarra-Beltran/g733-battery-waybar).
 
 Logitech solo ofrece G HUB, su software para ver la batería del G733, en Windows y macOS. En Linux no hay una forma integrada de saber cuánta batería le queda al headset.
 
@@ -191,6 +191,8 @@ kpackagetool6 -t Plasma/Applet --remove g733-battery
 sudo rm /etc/udev/rules.d/70-g733-battery.rules
 rm -r ~/.local/state/g733-battery
 ```
+
+Si sigues usando [g733-battery-waybar](https://github.com/Rafael-Ibarra-Beltran/g733-battery-waybar), ejecuta solo la primera línea: el módulo de Waybar usa la misma regla udev y la misma última lectura guardada.
 
 ## Créditos
 
